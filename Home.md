@@ -9,10 +9,13 @@ The National Health and Nutrition Examination Survey (NHANES) is a program of st
 This project aims to create combined data from 1999 to 2018.
 
 For this proof of concept we will utilize specific tables based on the research interests at the Florida International University, Robert Stempel College of Public Health which include:
-a) Heavy Metals
-b) Demographic variables
+a) Blood Heavy Metals 
+b) Demographic variables including income
 c) Cardiovascular Outcomes
 d) Smoking Status
+e) Alcohol Use
+f) Drug Use
+g) Blood Cholesterol
 
 The process includes the following steps:
 
