@@ -31,3 +31,9 @@ The process includes the following steps:
 6.	Load in meta data
 7.	Import data 
 
+3/24/2023
+1. Next steps  join the SEQN and year columns to see the years of data with individuals.
+Blood and demographic data expect to see the columns with each unique SEQN and the columns with the year with 1/NA telling us if there is data over time.
+Add a row average to see the years of follow up
+To meet again 3/31/2023
+
